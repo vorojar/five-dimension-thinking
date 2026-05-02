@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>五维思维实战指南</title>
+    <style>
+      :root {
+        --bg: #fafaf7;
+        --text: #2c3025;
+        --accent: #6b7f5e;
+        --border: #e2e3dc;
+        --code-bg: #f0f1ec;
+        --table-stripe: #f5f5f0;
+        --blockquote-border: #6b7f5e;
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1a1d17;
+          --text: #e3e4db;
+          --accent: #8fa87c;
+          --border: #353a2f;
+          --code-bg: #252820;
+          --table-stripe: #222520;
+          --blockquote-border: #8fa87c;
+          --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC",
+          sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.8;
+        padding: 2rem 1rem;
+      }
+      .container {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        color: var(--accent);
+      }
+      .subtitle {
+        font-size: 1.05rem;
+        color: var(--text);
+        opacity: 0.75;
+        margin-bottom: 2.5rem;
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 1.5rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 2.5rem 0 1rem;
+        color: var(--accent);
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 0.4rem;
+      }
+      h3 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin: 1.8rem 0 0.8rem;
+      }
+      h4 {
+        font-size: 1.05rem;
+        font-weight: 600;
+        margin: 1.2rem 0 0.6rem;
+      }
+      p {
+        margin: 0.8rem 0;
+      }
+      strong {
+        color: var(--accent);
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1rem 0;
+        font-size: 0.95rem;
+        box-shadow: var(--shadow);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      th,
+      td {
+        padding: 0.6rem 0.8rem;
+        border: 1px solid var(--border);
+        text-align: left;
+      }
+      th {
+        background: var(--accent);
+        color: #fff;
+        font-weight: 600;
+      }
+      tr:nth-child(even) {
+        background: var(--table-stripe);
+      }
+      blockquote {
+        border-left: 3px solid var(--blockquote-border);
+        padding: 0.6rem 1rem;
+        margin: 1rem 0;
+        background: var(--code-bg);
+        border-radius: 0 6px 6px 0;
+      }
+      blockquote p {
+        margin: 0.3rem 0;
+      }
+      pre {
+        background: var(--code-bg);
+        padding: 1rem;
+        border-radius: 8px;
+        overflow-x: auto;
+        margin: 1rem 0;
+        font-size: 0.9rem;
+        line-height: 1.6;
+      }
+      code {
+        font-family: "Cascadia Code", "Fira Code", "Consolas", monospace;
+        font-size: 0.9em;
+      }
+      :not(pre) > code {
+        background: var(--code-bg);
+        padding: 0.15em 0.4em;
+        border-radius: 4px;
+      }
+      hr {
+        border: none;
+        border-top: 1px solid var(--border);
+        margin: 2.5rem 0;
+      }
+      ul,
+      ol {
+        margin: 0.6rem 0 0.6rem 1.5rem;
+      }
+      li {
+        margin: 0.3rem 0;
+      }
+      .section-card {
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 1.5rem;
+        margin: 1.5rem 0;
+        box-shadow: var(--shadow);
+      }
+      .footer {
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+        text-align: center;
+        font-size: 0.85rem;
+        opacity: 0.6;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>五维思维实战指南</h1>
+      <p class="subtitle">
+        经济、政治、历史、哲学、军事——不是学科标签，而是五种底层思维操作系统。本指南不讲口号，只讲<strong>工具、案例、练习题和陷阱</strong>。
+      </p>
+
+      <h2>〇、先搞清楚一件事：五种思维不是平等的</h2>
+      <p>对不同人、不同阶段，优先级完全不同：</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>你的处境</th>
+            <th>优先思维</th>
+            <th>原因</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>刚毕业/资源少</td>
+            <td>经济→军事</td>
+            <td>先活下来，再谈其他</td>
+          </tr>
+          <tr>
+            <td>中层/有团队</td>
+            <td>政治→经济</td>
+            <td>组织生存比个人效率重要</td>
+          </tr>
+          <tr>
+            <td>高层/做决策</td>
+            <td>历史→哲学</td>
+            <td>方向错了，执行越强死越快</td>
+          </tr>
+          <tr>
+            <td>创业/打仗</td>
+            <td>军事→经济</td>
+            <td>资源有限，必须集中突破</td>
+          </tr>
+          <tr>
+            <td>迷茫/内耗</td>
+            <td>哲学→历史</td>
+            <td>先想清楚"我要什么"，再找路径</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <strong
+          >错误用法：刚毕业就用哲学思维纠结人生意义，结果啥也没干。</strong
+        >
+      </p>
+
+      <h3>自检：你现在该优先用哪种？</h3>
+      <p>回答一个问题：<strong>你当前最大的压力来源是什么？</strong></p>
+      <ul>
+        <li>没钱 → 经济</li>
+        <li>没资源/没人帮 → 政治</li>
+        <li>不知道方向对不对 → 历史</li>
+        <li>不知道自己要什么 → 哲学</li>
+        <li>竞争太激烈/时间紧迫 → 军事</li>
+      </ul>
+
+      <hr />
+
+      <h2>一、经济思维——算得清</h2>
+      <p><strong>一句话：在资源约束下做最优选择。</strong></p>
+
+      <div class="section-card">
+        <h3>核心工具：三个算式</h3>
+
+        <h4>① 机会成本 = 你放弃的最好替代选项的价值</h4>
+        <blockquote>
+          <p>
+            案例：你花3小时刷短视频。如果你时薪100元，机会成本是300元+3小时可用于学习/副业的潜在收益。很多人觉得自己"没花钱"，其实时间是最贵的资源。
+          </p>
+          <p>
+            <strong>实操</strong
+            >：每周日晚上，回顾本周花时间最多的3件事，分别写下"如果不做这件事，我会做什么"。坚持4周，你会对自己的时间分配有完全不同的认知。
+          </p>
+        </blockquote>
+
+        <h4>② 沉没成本 ≠ 决策依据</h4>
+        <blockquote>
+          <p>
+            案例：你花了2年做一个项目，现在明显没前途。"已经投入2年"不是继续的理由——继续投入的边际收益和边际成本才是。
+          </p>
+          <p>
+            <strong>实操</strong>：问自己一个问题——<strong
+              >如果今天从零开始，我还会选这条路吗？</strong
+            >
+            如果答案是"不会"，那就该止损，不管已经投入了多少。
+          </p>
+        </blockquote>
+
+        <h4>③ 复利公式：终值 = 本金 × (1+收益率)^时间</h4>
+        <blockquote>
+          <p>
+            案例：每天进步1%，一年后是1.01^365 =
+            37.8倍。但关键前提：<strong>方向必须正确</strong>。在错误方向上复利
+            = 复亏。
+          </p>
+          <p>
+            <strong>实操</strong
+            >：列出你正在"坚持"的3件事，分别评估它们的"收益率"是正、是零、还是负。负收益率的坚持，越久亏越多。
+          </p>
+        </blockquote>
+      </div>
+
+      <h3>练习题</h3>
+      <blockquote>
+        <p>你手上有20万存款，面前两个选择：</p>
+        <p>A. 付首付买一套小公寓（月供3000，3年后大概率涨10%）</p>
+        <p>
+          B. 投资自己学一门新技能（学费5万，3个月脱产，学完后薪资可能涨30%）
+        </p>
+        <p>用机会成本、沉没成本、复利三个框架分别分析，你会选哪个？为什么？</p>
+      </blockquote>
+
+      <h3>过度使用的陷阱</h3>
+      <ul>
+        <li><strong>一切用钱衡量</strong> → 忽略关系、信任、健康等无形资产</li>
+        <li>
+          <strong>过度优化</strong> →
+          在小事上精打细算，大事上犯糊涂（"捡芝麻丢西瓜"）
+        </li>
+        <li>
+          <strong>只看短期ROI</strong> →
+          放弃需要长期积累但回报巨大的事（如学一门硬技能）
+        </li>
+      </ul>
+
+      <hr />
+
+      <h2>二、政治思维——看得稳</h2>
+      <p><strong>一句话：理解权力结构，在组织中生存并推动事情。</strong></p>
+
+      <div class="section-card">
+        <h3>核心工具：权力地图</h3>
+        <p>遇到任何组织决策，画一张图：</p>
+        <pre>
+        [决策者：谁说了算？]
+              ↑
+    [影响者：谁能左右决策者？]
+              ↑
+    [执行者：谁来落地？]
+              ↑
+    [受益者/受损者：谁得利谁吃亏？]
+</pre
+        >
+        <blockquote>
+          <p>案例：你想推动一个新流程。</p>
+          <ul>
+            <li>决策者是你的直属领导</li>
+            <li>但领导的领导（影响者）对这个方向有疑虑</li>
+            <li>执行者是隔壁部门，他们会觉得增加了工作量</li>
+            <li>
+              <strong>正确策略</strong
+              >：先搞定影响者背书，再找执行者中愿意配合的人做试点，最后用试点结果说服决策者
+            </li>
+            <li>
+              <strong>错误策略</strong>：直接找决策者提案，被影响者一句话否决
+            </li>
+          </ul>
+        </blockquote>
+      </div>
+
+      <div class="section-card">
+        <h3>核心工具：利益交换矩阵</h3>
+        <p>推动任何事情之前，先想清楚每个人要什么：</p>
+        <table>
+          <thead>
+            <tr>
+              <th>角色</th>
+              <th>他们要什么</th>
+              <th>你能给什么</th>
+              <th>他们怕什么</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>决策者</td>
+              <td>政绩/安全感</td>
+              <td>数据支撑/风险兜底</td>
+              <td>出事担责</td>
+            </tr>
+            <tr>
+              <td>影响者</td>
+              <td>被尊重/知情权</td>
+              <td>提前沟通/给面子</td>
+              <td>被架空</td>
+            </tr>
+            <tr>
+              <td>执行者</td>
+              <td>不增加负担</td>
+              <td>简化流程/给好处</td>
+              <td>白干活</td>
+            </tr>
+          </tbody>
+        </table>
+        <blockquote>
+          <p>
+            <strong>实操</strong
+            >：每次需要跨部门协作前，花10分钟填这张表。你会发现80%的阻力来自"你没给对方想要的东西"。
+          </p>
+        </blockquote>
+      </div>
+
+      <h3>练习题</h3>
+      <blockquote>
+        <p>
+          你发现公司一个流程有严重漏洞，修好能省50万/年。但这个流程是你的上级设计的，他以此为政绩。
+        </p>
+        <p>你会怎么做？画出权力地图，写出你的策略。</p>
+      </blockquote>
+
+      <h3>过度使用的陷阱</h3>
+      <ul>
+        <li>
+          <strong>一切看立场</strong> → 失去判断对错的能力，变成纯粹的机会主义者
+        </li>
+        <li><strong>过度揣测</strong> → 把简单问题复杂化，"想太多"反而误事</li>
+        <li><strong>只搞关系不做事</strong> → 短期有效，长期被看穿</li>
+      </ul>
+
+      <hr />
+
+      <h2>三、历史思维——看得远</h2>
+      <p><strong>一句话：用时间尺度压缩问题，在模式中找确定性。</strong></p>
+
+      <div class="section-card">
+        <h3>核心工具：三层类比法</h3>
+        <p>遇到新事物，问三个问题：</p>
+
+        <h4>① 历史上最像它的是什么？</h4>
+        <blockquote>
+          <p>
+            案例：AI像什么？像电力（通用技术）、像印刷术（信息传播革命）、像工业革命（生产力跃迁）。
+          </p>
+        </blockquote>
+
+        <h4>② 那个类比的结局是什么？</h4>
+        <blockquote>
+          <p>电力 → 所有行业被重塑，但赢家是"用电的应用层"而非发电厂。</p>
+          <p>印刷术 → 识字率飙升，教会垄断被打破，宗教改革。</p>
+          <p>工业革命 → 手工业者大规模失业，但新岗位数量远超旧岗位。</p>
+        </blockquote>
+
+        <h4>③ 这次有什么关键不同？</h4>
+        <blockquote>
+          <p>
+            AI的不同：速度极快（电力用了50年渗透，AI可能5年）、不需要物理基础设施、能自我改进。
+          </p>
+          <p>
+            <strong>结论</strong
+            >：AI大概率重塑所有行业，赢家是"用AI的应用层"，但窗口期比历史上任何技术革命都短。
+          </p>
+        </blockquote>
+      </div>
+
+      <div class="section-card">
+        <h3>核心工具：周期定位法</h3>
+        <p>
+          任何事物都有周期。关键不是预测拐点，而是<strong>判断自己处在周期的哪个位置</strong>。
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>周期阶段</th>
+              <th>特征</th>
+              <th>该做什么</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>底部</td>
+              <td>恐慌、无人关注、价格低</td>
+              <td>积累、布局、买入</td>
+            </tr>
+            <tr>
+              <td>上升</td>
+              <td>乐观、越来越多的人加入</td>
+              <td>加速扩张、享受红利</td>
+            </tr>
+            <tr>
+              <td>顶部</td>
+              <td>狂热、"这次不一样"、人人都在谈</td>
+              <td>收缩、锁定利润、准备退路</td>
+            </tr>
+            <tr>
+              <td>下降</td>
+              <td>悲观、裁员、项目砍掉</td>
+              <td>保存实力、学习新技能、等待</td>
+            </tr>
+          </tbody>
+        </table>
+        <blockquote>
+          <p>
+            <strong>实操</strong
+            >：问自己——"我所在的行业/领域，现在周围人的情绪是恐慌、理性、乐观还是狂热？"
+            情绪越极端，越接近拐点。
+          </p>
+        </blockquote>
+      </div>
+
+      <h3>练习题</h3>
+      <blockquote>
+        <p>
+          2020-2024年的加密货币市场，用三层类比法分析：它最像历史上的什么？结局是什么？这次有什么不同？你现在该做什么？
+        </p>
+      </blockquote>
+
+      <h3>过度使用的陷阱</h3>
+      <ul>
+        <li>
+          <strong>过度类比</strong> → 忽略关键差异，"这次不一样"有时是真的
+        </li>
+        <li>
+          <strong>宿命论</strong> → "历史必然"导致消极等待，错过主动改变的机会
+        </li>
+        <li>
+          <strong>只看过去</strong> → 面对全新问题（如AI对齐）时，历史没有答案
+        </li>
+      </ul>
+
+      <hr />
+
+      <h2>四、哲学思维——想得通</h2>
+      <p><strong>一句话：审视前提，容纳矛盾，建立一致的认知框架。</strong></p>
+
+      <div class="section-card">
+        <h3>核心工具：苏格拉底五问</h3>
+        <p>对任何信念，连问五次"为什么"：</p>
+        <blockquote>
+          <p>信念："我应该追求稳定的工作"</p>
+          <p>1. 为什么？→ 因为稳定意味着安全感</p>
+          <p>2. 为什么安全感重要？→ 因为我不想承受不确定性带来的焦虑</p>
+          <p>
+            3. 为什么焦虑是坏的？→
+            ……（开始动摇：焦虑一定是坏的吗？适度焦虑是成长的信号）
+          </p>
+          <p>
+            4. 为什么稳定一定能带来安全感？→
+            ……（开始动摇：行业变化、裁员，稳定本身就是幻觉）
+          </p>
+          <p>
+            5. 我真正想要的是什么？→ 可能不是"稳定"，而是"应对不确定性的能力"
+          </p>
+          <p>
+            <strong
+              >五问之后，你往往会发现：你以为的核心诉求，其实不是你真正想要的。</strong
+            >
+          </p>
+        </blockquote>
+      </div>
+
+      <div class="section-card">
+        <h3>核心工具：钢铁人论证</h3>
+        <blockquote>
+          <p>
+            不是"稻草人"（歪曲对方观点再反驳），而是"钢铁人"（把对方观点强化到最合理版本再反驳）。
+          </p>
+          <p>案例：你觉得"读书无用"是蠢话。</p>
+          <p>
+            钢铁人版本：在特定条件下（信息过载、注意力稀缺、实践优先的领域），系统性读书的边际收益确实低于直接实践和向高手请教。这不是"读书无用"，而是"读书的ROI因场景而异"。
+          </p>
+          <p>反驳这个钢铁人版本，比反驳"读书无用"四个字，能让你理解得更深。</p>
+        </blockquote>
+      </div>
+
+      <div class="section-card">
+        <h3>核心工具：前提审计</h3>
+        <blockquote>
+          <p>任何结论都建立在隐含前提上。找到前提，就找到了真正的分歧点。</p>
+          <p>案例：两个人争论"该不该跳槽"。</p>
+          <ul>
+            <li>A说该跳：隐含前提是"薪资是最重要的因素"</li>
+            <li>B说不该跳：隐含前提是"稳定性比薪资重要"</li>
+            <li>
+              <strong>真正的分歧不是"该不该跳"，而是"什么因素最重要"</strong>
+            </li>
+          </ul>
+          <p>
+            <strong>实操</strong
+            >：下次跟人争论时，先暂停，各自写下"我的结论是什么"和"我默认了什么前提"。你会发现90%的争论是前提不同，不是逻辑不同。
+          </p>
+        </blockquote>
+      </div>
+
+      <div class="section-card">
+        <h3>核心工具：悖论拆解</h3>
+        <blockquote>
+          <p>
+            遇到"既要A又要B"的矛盾，不要二选一，先问：<strong
+              >A和B真的互斥吗？</strong
+            >
+          </p>
+        </blockquote>
+        <table>
+          <thead>
+            <tr>
+              <th>表面矛盾</th>
+              <th>拆解后</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>既要稳定又要自由</td>
+              <td>稳定的现金流 + 自由的时间分配（远程工作、被动收入）</td>
+            </tr>
+            <tr>
+              <td>既要快又要好</td>
+              <td>在关键环节要好，在非关键环节要快（80/20法则）</td>
+            </tr>
+            <tr>
+              <td>既要独立又要合作</td>
+              <td>独立思考 + 协作执行（想清楚了再找人一起干）</td>
+            </tr>
+          </tbody>
+        </table>
+        <blockquote>
+          <p>
+            <strong>实操</strong
+            >：把"要么A要么B"改成"在什么条件下A，在什么条件下B"。90%的伪矛盾就此消解。
+          </p>
+        </blockquote>
+      </div>
+
+      <h3>练习题</h3>
+      <blockquote>
+        <p>
+          你相信"努力就会成功"。用苏格拉底五问审视这个信念，写出你的五轮追问和最终结论。
+        </p>
+      </blockquote>
+
+      <h3>过度使用的陷阱</h3>
+      <ul>
+        <li><strong>无限质疑</strong> → 什么都不敢信，陷入虚无主义</li>
+        <li><strong>只思考不行动</strong> → "想清楚再做"永远想不清楚</li>
+        <li>
+          <strong>用哲学逃避现实</strong> → 用"一切都是相对的"来合理化不努力
+        </li>
+      </ul>
+
+      <hr />
+
+      <h2>五、军事思维——打得赢</h2>
+      <p><strong>一句话：在竞争中集中优势、把握节奏、确保不败。</strong></p>
+
+      <div class="section-card">
+        <h3>核心工具：OODA循环（观察-判断-决策-行动）</h3>
+        <p>美军空战决策框架，也是竞争中最实用的思维工具：</p>
+        <pre>
+观察(O) → 判断(O) → 决策(D) → 行动(A)
+   ↑_________________________________↓
+              （循环，越快越好）
+</pre
+        >
+        <blockquote>
+          <p>案例：你在做一个副业项目。</p>
+          <ul>
+            <li>
+              <strong>观察</strong>：市场上类似产品定价、用户反馈、竞品动态
+            </li>
+            <li>
+              <strong>判断</strong>：用户最痛的点是什么？竞品没解决的是什么？
+            </li>
+            <li><strong>决策</strong>：集中资源解决那个痛点，其他先不管</li>
+            <li><strong>行动</strong>：快速上线MVP，获取真实反馈</li>
+            <li><strong>再观察</strong>：用户怎么用？数据如何？</li>
+            <li>……循环</li>
+          </ul>
+          <p>
+            <strong>关键：循环速度比单次决策质量更重要。</strong> 快速迭代 >
+            完美计划。
+          </p>
+        </blockquote>
+      </div>
+
+      <div class="section-card">
+        <h3>核心工具：不败清单</h3>
+        <p>做任何重大决策前，先问：</p>
+        <ol>
+          <li>
+            <strong>最坏情况是什么？</strong
+            >（具体到数字：亏多少钱？丢多少时间？）
+          </li>
+          <li>
+            <strong>我能承受吗？</strong
+            >（如果不能，怎么对冲？保险、止损线、Plan B）
+          </li>
+          <li><strong>不败的底线在哪？</strong>（活着才有翻盘机会）</li>
+        </ol>
+        <blockquote>
+          <p>案例：创业。</p>
+          <ul>
+            <li>最坏情况：亏50万，耗时1年</li>
+            <li>
+              能承受吗？如果这50万是你的全部积蓄，不能。如果只是你资产的10%，能。
+            </li>
+            <li>不败底线：保留6个月生活费+一个能回去上班的技能</li>
+          </ul>
+        </blockquote>
+      </div>
+
+      <div class="section-card">
+        <h3>核心工具：力量集中法则</h3>
+        <blockquote>
+          <p>资源有限时，不要分散，集中在一个点突破。</p>
+          <p>案例：找工作。</p>
+          <ul>
+            <li><strong>错误做法</strong>：海投100份简历，每份都一样</li>
+            <li>
+              <strong>正确做法</strong
+              >：选3-5个最匹配的目标公司，针对每家定制简历、研究业务、找内推、准备针对性方案
+            </li>
+          </ul>
+          <p>
+            <strong>实操</strong
+            >：问自己——"如果我只能做一件事，哪件事的杠杆最大？"
+            先做那件，其他全部暂停。
+          </p>
+        </blockquote>
+      </div>
+
+      <h3>练习题</h3>
+      <blockquote>
+        <p>
+          你有一个副业想法，需要投入3个月业余时间+5万元启动资金。用不败清单评估：最坏情况是什么？你能承受吗？你的不败底线在哪？
+        </p>
+      </blockquote>
+
+      <h3>过度使用的陷阱</h3>
+      <ul>
+        <li><strong>一切当打仗</strong> → 过度竞争心态，把合作者变成对手</li>
+        <li><strong>只看对手不看用户</strong> → 竞争导向而非价值导向</li>
+        <li>
+          <strong>过度集中</strong> → 把所有筹码押一个方向，一旦判断错误全盘皆输
+        </li>
+      </ul>
+
+      <hr />
+
+      <h2>六、五维冲突时怎么选？</h2>
+      <p>这是最难的部分。五种思维会互相打架，给你一个判断框架：</p>
+
+      <h3>冲突矩阵</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>冲突场景</th>
+            <th>判断标准</th>
+            <th>具体操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>经济说"止损" vs 军事说"坚持"</td>
+            <td><strong>看时间框架</strong></td>
+            <td>
+              短期（&lt;3个月无改善信号）→ 止损；长期（&gt;1年，底线还在）→ 坚持
+            </td>
+          </tr>
+          <tr>
+            <td>政治说"妥协" vs 哲学说"原则"</td>
+            <td><strong>看代价可逆性</strong></td>
+            <td>妥协的代价是面子→可以丢；是底线→不能让</td>
+          </tr>
+          <tr>
+            <td>历史说"等周期" vs 军事说"窗口稍纵即逝"</td>
+            <td><strong>看确定性</strong></td>
+            <td>对"周期会回来"有数据支撑→等；只是直觉→抓住眼前窗口</td>
+          </tr>
+          <tr>
+            <td>经济说"高ROI" vs 哲学说"不对"</td>
+            <td><strong>看后果可逆性</strong></td>
+            <td>
+              可逆→先做经济选择；不可逆→哲学优先（有些钱赚了会后悔一辈子）
+            </td>
+          </tr>
+          <tr>
+            <td>政治说"别出头" vs 军事说"必须先动"</td>
+            <td><strong>看信息优势</strong></td>
+            <td>你掌握的信息比对手多→先动；信息不足→先观察再动</td>
+          </tr>
+          <tr>
+            <td>历史说"前车之鉴" vs 经济说"这次机会不同"</td>
+            <td><strong>看变量数量</strong></td>
+            <td>
+              关键变量少（&lt;3个）→历史大概率重演；关键变量多→这次可能真不一样
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>万能兜底问题</h3>
+      <p>当五种思维给出五个不同答案时，问自己：</p>
+      <blockquote>
+        <p><strong>"十年后的我，会怎么评价今天的选择？"</strong></p>
+      </blockquote>
+      <p>这个问题能自动过滤掉短期噪音，留下真正重要的东西。</p>
+
+      <hr />
+
+      <h2>七、怎么练出这五种思维？</h2>
+      <p>光读没用，得练。以下是每种思维的<strong>日常训练法</strong>：</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>思维</th>
+            <th>日常训练</th>
+            <th>频率</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>经济</td>
+            <td>每次消费/花时间前，花10秒想"机会成本是什么"</td>
+            <td>每天</td>
+          </tr>
+          <tr>
+            <td>政治</td>
+            <td>每次开会/协作前，花5分钟画权力地图</td>
+            <td>每周2-3次</td>
+          </tr>
+          <tr>
+            <td>历史</td>
+            <td>每遇到一个新趋势，用三层类比法分析</td>
+            <td>每周1次</td>
+          </tr>
+          <tr>
+            <td>哲学</td>
+            <td>每遇到一个强烈观点（自己的或别人的），用苏格拉底五问审视</td>
+            <td>每周1次</td>
+          </tr>
+          <tr>
+            <td>军事</td>
+            <td>每次做重要决策前，填写不败清单</td>
+            <td>每次决策</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <strong>进阶训练</strong
+        >：每周选一个你关心的问题（行业趋势、职业选择、投资决策），用五种思维分别分析一遍，写出五种不同的结论，然后用冲突矩阵判断该听谁的。坚持8周，你的决策质量会有质的飞跃。
+      </p>
+
+      <hr />
+
+      <h2>八、一页纸速查表</h2>
+      <pre>
+遇到问题
+    ↓
+┌─ 经济：算清账（机会成本、沉没成本、复利）
+├─ 政治：画权力地图 + 利益交换矩阵
+├─ 历史：三层类比 + 周期定位
+├─ 哲学：苏格拉底五问 + 钢铁人论证 + 前提审计
+└─ 军事：OODA循环 + 不败清单 + 力量集中
+    ↓
+五维冲突？→ 查冲突矩阵
+    ↓
+万能兜底：十年后的我怎么看？
+    ↓
+执行后复盘：哪个思维判断对了？哪个偏了？为什么？
+</pre
+      >
+
+      <hr />
+
+      <h2>最后的话</h2>
+      <p>
+        五种思维是工具，不是答案。工具的价值取决于使用者的判断力，而判断力只能在真实决策中磨出来。
+      </p>
+      <p>
+        读完这篇指南，你不会自动变成高手。但下次做决策时，如果你能多问一句"我是不是只在用一种思维看这个问题"——这篇指南就值了。
+      </p>
+      <p>
+        <strong>最终检验标准</strong
+        >：三个月后，你遇到一个重大决策，不需要翻这篇文档，自然而然地从多个维度思考——那才算真正内化了。
+      </p>
+
+      <div class="footer">
+        <p>
+          五维思维实战指南 ·
+          <a href="https://github.com/vorojar/five-dimension-thinking"
+            >GitHub</a
+          >
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
